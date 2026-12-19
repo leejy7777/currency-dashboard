@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-19 11:27:47",
+  "last_updated": "2026-12-19 17:25:14",
   "exchange_rates": [
     {
       "name": "USD/KRW",
       "symbol": "USDKRW=X",
-      "current": 1344.02,
-      "change_percent": 0.39,
+      "current": 1347.0,
+      "change_percent": 0.61,
       "stats": {
         "mean": 1360.06,
         "median": 1352.82,
@@ -2617,7 +2617,7 @@
           1340.89,
           1353.2,
           1338.8,
-          1344.02
+          1347.0
         ]
       }
     },
@@ -5242,8 +5242,8 @@
     {
       "name": "CNY/KRW",
       "symbol": "CNYKRW=X",
-      "current": 200.53,
-      "change_percent": 0.43,
+      "current": 200.94,
+      "change_percent": 0.64,
       "stats": {
         "mean": 194.69,
         "median": 192.25,
@@ -7855,7 +7855,7 @@
           200.12,
           201.64,
           199.67,
-          200.53
+          200.94
         ]
       }
     },
@@ -10480,8 +10480,8 @@
     {
       "name": "VND/KRW",
       "symbol": "VNDKRW=X",
-      "current": 0.0516,
-      "change_percent": 0.66,
+      "current": 0.0517,
+      "change_percent": 0.88,
       "stats": {
         "mean": 0.0547,
         "median": 0.0546,
@@ -13093,7 +13093,7 @@
           0.0515,
           0.0519,
           0.0513,
-          0.0516
+          0.0517
         ]
       }
     },
@@ -18342,8 +18342,8 @@
     {
       "name": "DXY (달러 인덱스)",
       "symbol": "DX-Y.NYB",
-      "current": 106.44,
-      "change_percent": 0.37,
+      "current": 106.29,
+      "change_percent": 0.23,
       "stats": {
         "mean": 102.51,
         "median": 102.54,
@@ -20867,7 +20867,7 @@
           105.72,
           106.62,
           106.05,
-          106.44
+          106.29
         ]
       }
     }
