@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 20:39:46",
+  "last_updated": "2027-01-02 05:15:43",
   "exchange_rates": [
     {
       "name": "USD/KRW",
@@ -5236,8 +5236,8 @@
     {
       "name": "CNY/KRW",
       "symbol": "CNYKRW=X",
-      "current": 199.07,
-      "change_percent": 0.09,
+      "current": 199.39,
+      "change_percent": 0.25,
       "stats": {
         "mean": 194.78,
         "median": 192.4,
@@ -7845,7 +7845,7 @@
           199.42,
           198.44,
           198.89,
-          199.07
+          199.39
         ]
       }
     },
